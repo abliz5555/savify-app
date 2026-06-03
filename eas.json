@@ -14,6 +14,7 @@
         "EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY": "pk_test_d2lzZS1nYXRvci00NS5jbGVyay5hY2NvdW50cy5kZXYk",
         "EXPO_PUBLIC_SUPABASE_URL": "https://cmlewbfricsklzncddnc.supabase.co",
         "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNtbGV3YmZyaWNza2x6bmNkZG5jIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODAzODYxMzgsImV4cCI6MjA5NTk2MjEzOH0.L-4XnbxKRlrOMGMZHGskmvFMbKUsOC90BQi_L8N5-n4",
+        "EXPO_PUBLIC_API_URL": "https://95c4c265-4b6e-4583-8302-085faedf531c-00-bm3scz9ixo5u.sisko.replit.dev",
         "EXPO_PUBLIC_REVENUECAT_IOS_API_KEY": "appl_WpQiCoezfUXVyQLZNgZfWdbYoYI"
       }
     },
@@ -26,6 +27,7 @@
         "EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY": "pk_test_d2lzZS1nYXRvci00NS5jbGVyay5hY2NvdW50cy5kZXYk",
         "EXPO_PUBLIC_SUPABASE_URL": "https://cmlewbfricsklzncddnc.supabase.co",
         "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNtbGV3YmZyaWNza2x6bmNkZG5jIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODAzODYxMzgsImV4cCI6MjA5NTk2MjEzOH0.L-4XnbxKRlrOMGMZHGskmvFMbKUsOC90BQi_L8N5-n4",
+        "EXPO_PUBLIC_API_URL": "https://95c4c265-4b6e-4583-8302-085faedf531c-00-bm3scz9ixo5u.sisko.replit.dev",
         "EXPO_PUBLIC_REVENUECAT_IOS_API_KEY": "appl_WpQiCoezfUXVyQLZNgZfWdbYoYI"
       }
     },
@@ -41,6 +43,7 @@
         "EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY": "pk_test_YWN0aXZlLXBob2VuaXgtNC5jbGVyay5hY2NvdW50cy5kZXYk",
         "EXPO_PUBLIC_SUPABASE_URL": "https://cmlewbfricsklzncddnc.supabase.co",
         "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNtbGV3YmZyaWNza2x6bmNkZG5jIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODAzODYxMzgsImV4cCI6MjA5NTk2MjEzOH0.L-4XnbxKRlrOMGMZHGskmvFMbKUsOC90BQi_L8N5-n4",
+        "EXPO_PUBLIC_API_URL": "https://95c4c265-4b6e-4583-8302-085faedf531c-00-bm3scz9ixo5u.sisko.replit.dev",
         "EXPO_PUBLIC_REVENUECAT_IOS_API_KEY": "appl_WpQiCoezfUXVyQLZNgZfWdbYoYI"
       }
     }
