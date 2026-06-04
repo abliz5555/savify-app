@@ -15,8 +15,8 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "splash": {
-  "image": "./assets/images/splash-black.png",
-  "resizeMode": "cover",
+  "image": "./assets/images/icon.png",
+  "resizeMode": "contain",
   "backgroundColor": "#0f0f0f"
 },
     "ios": {
