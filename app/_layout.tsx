@@ -66,32 +66,27 @@ const tokenCache = {
 
 // ─── In-App Splash Screen ────────────────────────────────────────────────────
 
+// ─── In-App Splash Screen ────────────────────────────────────────────────────
+
 function AppSplash({ onDone }: { onDone: () => void }) {
-  const opacity  = useRef(new Animated.Value(0)).current;
-  const scale    = useRef(new Animated.Value(0.82)).current;
-  const tagOpacity = useRef(new Animated.Value(0)).current;
+  const rootOpacity = useRef(new Animated.Value(1)).current;
+  const scale       = useRef(new Animated.Value(0.88)).current;
+  const tagOpacity  = useRef(new Animated.Value(0)).current;
 
   useEffect(() => {
-    Animated.parallel([
-      Animated.timing(opacity, { toValue: 1, duration: 600, useNativeDriver: true }),
-      Animated.spring(scale, { toValue: 1, friction: 7, tension: 100, useNativeDriver: true }),
-    ]).start();
-
-    Animated.timing(tagOpacity, { toValue: 1, duration: 500, delay: 300, useNativeDriver: true }).start();
+    Animated.spring(scale, { toValue: 1, friction: 7, tension: 100, useNativeDriver: true }).start();
+    Animated.timing(tagOpacity, { toValue: 1, duration: 400, delay: 250, useNativeDriver: true }).start();
 
     const fadeOut = setTimeout(() => {
-      Animated.parallel([
-        Animated.timing(opacity, { toValue: 0, duration: 380, useNativeDriver: true }),
-        Animated.timing(scale, { toValue: 0.93, duration: 380, useNativeDriver: true }),
-      ]).start(() => onDone());
-    }, 1300);
+      Animated.timing(rootOpacity, { toValue: 0, duration: 350, useNativeDriver: true }).start(() => onDone());
+    }, 1600);
 
     return () => clearTimeout(fadeOut);
   }, []);
 
   return (
-    <View style={ss.splashRoot} pointerEvents="none">
-      <Animated.View style={[ss.splashContent, { opacity, transform: [{ scale }] }]}>
+    <Animated.View style={[ss.splashRoot, { opacity: rootOpacity }]} pointerEvents="none">
+      <Animated.View style={[ss.splashContent, { transform: [{ scale }] }]}>
         <Image
           source={require("../assets/images/logo.jpg")}
           style={ss.splashLogo}
@@ -101,7 +96,7 @@ function AppSplash({ onDone }: { onDone: () => void }) {
           Track. Save. Grow.
         </Animated.Text>
       </Animated.View>
-    </View>
+    </Animated.View>
   );
 }
 
@@ -113,15 +108,8 @@ const ss = StyleSheet.create({
     justifyContent: "center",
     zIndex: 999,
   },
-  splashContent: {
-    alignItems: "center",
-    gap: 18,
-  },
-  splashLogo: {
-    width: 150,
-    height: 150,
-    borderRadius: 34,
-  },
+  splashContent: { alignItems: "center", gap: 18 },
+  splashLogo: { width: 150, height: 150, borderRadius: 34 },
   splashTag: {
     color: "#6b7280",
     fontSize: 15,
@@ -287,6 +275,7 @@ export default function RootLayout() {
     Inter_800ExtraBold,
     Inter_900Black,
   });
+  
 
   const [splashDone, setSplashDone] = useState(false);
 
