@@ -1,5 +1,6 @@
 {
-  "name": "@workspace/savify-mobile",
+  "name": "savify-mobile",
+"packageManager": "pnpm@11.5.1",
   "version": "1.0.0",
   "private": true,
   "main": "expo-router/entry",
